@@ -14,18 +14,32 @@ GRP to follow the leader if you're standing near them, or path track/auto-follow
 # Triggers
 ### Set Lead
 When combat lead is designated, will begin capturing their target calls and prompts to gather/follow
+
+`"Squad lead\: (\w+) \- group up on me at \((\d+)\)!`
 ### Set Second
 Second in command declare- if it's you, you'll be made doubly aware
+
+`(\w+) says, "Designating (\w+) as second in command."`
 ### Target Assist
 Captures leader's target and prompts to adjust with SQT if needed
+
+`(\w+) say(s?), \"TARGET (\w+)\."`
 ### Room Check
 Routine for auto-follow, disables upon meeting condition
+
+`return isPrompt()`
 ### Prompt String
 Appends prompt line with leader/target names
+
+`return isPrompt()`
 ### Pass Command
 Tells designated second in command to take over the squad
+
+`^You have been slain by`
 ### Command Passed
 Other half of the above, takes over if you are the designated second
+
+`(.*) "I'm down, take over!"$`
 
 
 # Scripts
