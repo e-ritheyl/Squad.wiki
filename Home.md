@@ -9,6 +9,15 @@ SQS [name] for combat lead to designate second in command, who will take over in
 SQT (note, without argument) sets your target to match the leader's
 ### Group Up
 GRP to follow the leader if you're standing near them, or path track/auto-follow
+## Pyromancer (add-on)
+### Designate Melder
+SQMELD to mark yourself as the primary melder
+Presently this is only to echo the current usage, coordinating missile strikes.
+Future releases are planned to include integrated meld callouts for movement, node hits and more.
+### Missile Target
+SQM enables/disables auto-missile per primary melder's calls
+### Melder Missile
+SMT to call out for auto-missile prep, SMT [name] to fire
 
 
 # Triggers
