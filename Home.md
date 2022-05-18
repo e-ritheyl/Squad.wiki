@@ -11,8 +11,8 @@ SQT (note, without argument) sets your target to match the leader's
 GRP to follow the leader if you're standing near them, or path track/auto-follow
 ## Pyromancer (add-on)
 ### Designate Melder
-SQMELD to mark yourself as the primary melder
-Presently this is only to echo the current usage, coordinating missile strikes.
+SQMELD to mark yourself as the primary melder<br>
+Presently this is only to echo the current usage, coordinating missile strikes.<br>
 Future releases are planned to include integrated meld callouts for movement, node hits and more.
 ### Missile Target
 SQM enables/disables auto-missile per primary melder's calls
